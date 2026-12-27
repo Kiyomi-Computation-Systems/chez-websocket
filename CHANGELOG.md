@@ -20,6 +20,9 @@ All notable changes to chez-websocket are recorded here. The format follows
   - chez-libuv v0.12.0 under it. chez-httparse v0.6.0, uriparse v0.9.0 and
     byte-machine v0.9.0 are unchanged.
 
+  Autobahn|Testsuite's 301 cases keep their verdicts: 291 OK, 7 NON-STRICT and 3
+  INFORMATIONAL.
+
 ## [0.6.0] - 2026-11-16
 
 chez-websocket is an Akku package, a new way to install it, with no change to the
