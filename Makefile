@@ -18,7 +18,7 @@ CHEZ ?= chez
 
 # --- the pin -----------------------------------------------------------------
 SERVER_DIR := vendor/chez-http-server
-SERVER_PIN := f1d22201f8ed58657e1c2367fed9a035694761d6  # v0.11.0
+SERVER_PIN := 2282f9679af0f20c86d04e023ea3264345f8eb8c  # v0.13.0
 
 # The package Akku.manifest's depends names, with its vendored copy, the one
 # the suites run against: NAME=DIR.  check-pins holds the manifest to it.
