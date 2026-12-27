@@ -20,6 +20,10 @@ All notable changes to chez-websocket are recorded here. The format follows
   - chez-libuv v0.12.0 under it. chez-httparse v0.6.0, uriparse v0.9.0 and
     byte-machine v0.9.0 are unchanged.
 
+  An idle WebSocket costs what it did. On an Apple M1, measured at the same time, it
+  held 5,448 to 5,626 B on v0.13.0 and 5,450 to 5,618 B on v0.11.0, and the server's
+  own idle connection 2,062 to 2,224 B and 2,063 to 2,223 B.
+
   Autobahn|Testsuite's 301 cases keep their verdicts: 291 OK, 7 NON-STRICT and 3
   INFORMATIONAL.
 
