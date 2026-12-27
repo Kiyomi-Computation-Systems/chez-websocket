@@ -6,6 +6,20 @@ All notable changes to chez-websocket are recorded here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- **Pinned at chez-http-server v0.13.0**, from v0.11.0, and `Akku.manifest` asks for
+  it at `^0.13.0`. The server's v0.12.0 is not on the Akku index, so a project that
+  takes chez-websocket through Akku moves from the server's 0.11 to its 0.13. The pin
+  needs no change to the library's code. It brings:
+  - `await-outside`, by which a handler waits for work done on another thread;
+  - a listener that stops accepting on Linux or macOS noticed, logged and drained,
+    where it spun the loop at full CPU, and a failed accept tried again;
+  - `serve` returning why the server stopped, `'shutdown` or
+    `(listener-failed errno)`;
+  - chez-libuv v0.12.0 under it. chez-httparse v0.6.0, uriparse v0.9.0 and
+    byte-machine v0.9.0 are unchanged.
+
 ## [0.6.0] - 2026-11-16
 
 chez-websocket is an Akku package, a new way to install it, with no change to the
