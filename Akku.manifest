@@ -25,5 +25,5 @@
   (authors "Kiyomi Computation Systems LLC")
   (homepage "https://github.com/Kiyomi-Computation-Systems/chez-websocket")
   (license "BSD-3-Clause")
-  (depends ("chez-http-server" "^0.11.0"))
+  (depends ("chez-http-server" "^0.13.0"))
   (depends/dev ("chez-cmark-gfm" "^2.0.0")))
